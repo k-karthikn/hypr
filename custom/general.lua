@@ -4,6 +4,12 @@ hl.config({
             enabled = true,
             intensity = 0.08,
         }
+    },
+    input = {
+        sensitivity = 0.7,
+        touchpad = {
+            disable_while_typing = false,
+        }
     }
 })
 hl.curve("softBounce", {
