@@ -1,10 +1,10 @@
 -- ######## Window rules ########
 
 -- Disable blur for xwayland context menus
--- hl.window_rule({match = {class = "^()$", title = "^()$" },                   no_blur = true })
+hl.window_rule({match = {class = "^()$", title = "^()$" },                   no_blur = true })
 
 -- Disable blur for every window
--- hl.window_rule({match = {class = ".*" }, no_blur = true })
+hl.window_rule({match = {class = ".*" }, no_blur = true })
 
 -- Floating
 hl.window_rule({match = {title = "^(Open File)(.*)$" },                      center = true})
@@ -88,7 +88,7 @@ hl.window_rule({match = {float = 0 }, no_shadow = true})
 hl.workspace_rule({ workspace = "special:special", gaps_out = 30 })
 
 -- ######## Layer rules ########
-hl.layer_rule({ match = { namespace = ".*" }, xray = false})
+hl.layer_rule({ match = { namespace = ".*" }, xray = true})
 hl.layer_rule({ match = { namespace = "walker" }, no_anim = true})
 hl.layer_rule({ match = { namespace = "selection" }, no_anim = true})
 hl.layer_rule({ match = { namespace = "overview" }, no_anim = true})
